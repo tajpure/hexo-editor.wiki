@@ -1,8 +1,3 @@
-title: Getting Started
-date: 2016-06-20 20:43:49
-tags: [hexo,editor,markdown]
-categories: [docs]
----
 ## Dependencies
 * [Node.js](https://nodejs.org) v4.0+
 * [Redis](http://redis.io/download)
