@@ -33,10 +33,6 @@ Set your hexo blog directory to the "base_dir".
 #### *port*
 The default port of Hexo Editor is 2048
 
-#### *redis host and port*
-The redis host is your local host.
-The redis port is it's default port: 6379.
-
 ### start
 ```
 npm start
